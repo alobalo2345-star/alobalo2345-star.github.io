@@ -12,18 +12,6 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 
-# === 隐私保护：以下 Vault 内容不上传 GitHub ===
-content/.claudian/
-content/密码.md
-content/图片/
-content/ppt_extracted/
-content/时间戳记事/
-content/杂务/
-content/短期任务汇总.md
-content/FOLLOWFW.md
-content/时间表.md
-content/理想时间规划/
-content/实际时间对比/
-content/雅思作业练习.md
-content/雅思作文积累.md
-content/不可同意高风险决策中的责任加权模型 ——基于风险分配、非同意影响补偿与关系基线偏离的恩情理论.md
+# === 所有 Vault 内容不直接提交 ===
+content/*
+!content/csapp学习----前置知识.md
